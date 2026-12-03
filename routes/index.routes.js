@@ -1,0 +1,27 @@
+const Router = require("express").Router()
+
+const MaincategoryRouter = require("./maincategory.routes")
+const SubcategoryRouter = require("./subcategory.routes")
+const BrandRouter = require("./brand.routes")
+const FeatureRouter = require("./feature.routes")
+const FaqRouter = require("./faq.routes")
+const NewsletterRouter = require("./newsletter.routes")
+const ContactUsRouter = require("./contactus.routes")
+const SettingRouter = require("./setting.routes")
+const ProductRouter = require("./product.routes")
+const UserRouter = require("./user.routes")
+const CartRouter = require("./cart.routes")
+
+Router.use("/maincategory",MaincategoryRouter)
+Router.use("/subcategory",SubcategoryRouter)
+Router.use("/brand",BrandRouter)
+Router.use("/feature",FeatureRouter)
+Router.use("/faq",FaqRouter)
+Router.use("/newsletter",NewsletterRouter)
+Router.use("/contactus",ContactUsRouter)
+Router.use("/setting",SettingRouter)
+Router.use("/product",ProductRouter)
+Router.use("/user",UserRouter)
+Router.use("/cart",CartRouter)
+
+module.exports = Router
